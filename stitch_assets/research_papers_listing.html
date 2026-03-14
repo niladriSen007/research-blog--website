@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Research Papers Library</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1162d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+<div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+<!-- Header Section -->
+<header class="sticky top-0 z-50 bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center px-4 py-3 md:px-8 justify-between max-w-7xl mx-auto w-full">
+<div class="flex items-center gap-4">
+<div class="text-primary cursor-pointer">
+<span class="material-symbols-outlined text-3xl">menu_book</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white">ScholarHub</h1>
+</div>
+<div class="hidden md:flex flex-1 max-w-md mx-8">
+<div class="relative w-full">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-slate-400">search</span>
+<input class="w-full bg-slate-100 dark:bg-slate-800 border-none rounded-lg py-2 pl-10 pr-4 focus:ring-2 focus:ring-primary/50 text-sm" placeholder="Search 200M+ papers..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<div class="h-8 w-8 rounded-full bg-primary/20 flex items-center justify-center border border-primary/30 overflow-hidden">
+<img alt="Profile" data-alt="User profile avatar circle" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA2HeQSlCNn6swaFwoqRh3i5xTMcVsyB1kwlVBkzhUsZL7gvQrnp4HiJAOMdbvE5n9DASvh4YGYFIwfygmiqNcLYwz9FeOIG4_4SBuIZyRaL9XUEMj1UJ_zCzIMje5otNfdf1fExlZP9pNm_JyRWqe52dni8Zt-5XuvkGkPVHHSZrAX4Gk4t5K2AUrDUe5lisTF_vQrdskdPQUkXo4ikK8QOX1ixtOShCI7JqPJdQ1iYVRBEpI5_KrPzz9dNtkIzN38c_noaEVLnJI"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto px-4 py-6 md:px-8">
+<!-- Filter & Sort Bar -->
+<div class="flex flex-col gap-4 mb-8">
+<div class="flex items-center justify-between">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-white">Research Papers</h2>
+<div class="flex items-center gap-2">
+<span class="text-sm text-slate-500">Sort by:</span>
+<button class="flex items-center gap-1 text-sm font-semibold text-primary">
+                            Most Recent
+                            <span class="material-symbols-outlined text-sm">expand_more</span>
+</button>
+</div>
+</div>
+<div class="flex gap-2 overflow-x-auto pb-2 no-scrollbar">
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-primary text-white px-5 text-sm font-medium">
+                        All Fields
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-5 text-sm font-medium text-slate-700 dark:text-slate-300 hover:border-primary transition-colors">
+                        Computer Science
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-5 text-sm font-medium text-slate-700 dark:text-slate-300 hover:border-primary transition-colors">
+                        Artificial Intelligence
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-5 text-sm font-medium text-slate-700 dark:text-slate-300 hover:border-primary transition-colors">
+                        Quantum Physics
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center gap-x-2 rounded-full bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-5 text-sm font-medium text-slate-700 dark:text-slate-300 hover:border-primary transition-colors">
+                        Biotechnology
+                    </button>
+<button class="flex h-9 items-center justify-center rounded-full bg-slate-100 dark:bg-slate-800 px-3 text-slate-500">
+<span class="material-symbols-outlined text-lg">tune</span>
+</button>
+</div>
+</div>
+<!-- Paper Listings Grid/List -->
+<div class="grid grid-cols-1 gap-6">
+<!-- Paper Card 1 -->
+<div class="group flex flex-col md:flex-row gap-6 p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-primary/30 transition-all">
+<div class="w-full md:w-48 h-32 md:h-full bg-slate-100 dark:bg-slate-800 rounded-lg flex-shrink-0 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-primary/5"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="material-symbols-outlined text-6xl">article</span>
+</div>
+<div class="absolute top-2 right-2">
+<span class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider bg-white/90 dark:bg-slate-900/90 rounded text-primary">PDF</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 gap-2">
+<div class="flex flex-wrap gap-2 mb-1">
+<span class="px-2 py-0.5 rounded bg-primary/10 text-primary text-xs font-semibold">Deep Learning</span>
+<span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500 text-xs font-semibold">NLP</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-slate-900 dark:text-white group-hover:text-primary transition-colors">Attention Is All You Need</h3>
+<p class="text-sm font-medium text-slate-600 dark:text-slate-400">Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">
+                            We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely. Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable.
+                        </p>
+<div class="mt-4 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 dark:border-slate-800 pt-4">
+<div class="flex items-center gap-6 text-slate-500 text-xs">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">calendar_today</span>
+<span>Jun 12, 2017</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">chat_bubble_outline</span>
+<span>142 comments</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">format_quote</span>
+<span>105k citations</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+<button class="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-all shadow-sm shadow-primary/20">
+                                    Read Paper
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Paper Card 2 -->
+<div class="group flex flex-col md:flex-row gap-6 p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-primary/30 transition-all">
+<div class="w-full md:w-48 h-32 md:h-full bg-slate-100 dark:bg-slate-800 rounded-lg flex-shrink-0 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-primary/5"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="material-symbols-outlined text-6xl">analytics</span>
+</div>
+<div class="absolute top-2 right-2">
+<span class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider bg-white/90 dark:bg-slate-900/90 rounded text-primary">PDF</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 gap-2">
+<div class="flex flex-wrap gap-2 mb-1">
+<span class="px-2 py-0.5 rounded bg-primary/10 text-primary text-xs font-semibold">Generative AI</span>
+<span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500 text-xs font-semibold">Computer Vision</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-slate-900 dark:text-white group-hover:text-primary transition-colors">Generative Adversarial Nets</h3>
+<p class="text-sm font-medium text-slate-600 dark:text-slate-400">Ian J. Goodfellow, Jean Pouget-Abadie, Mehdi Mirza</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">
+                            We propose a new framework for estimating generative models via an adversarial process, in which we simultaneously train two models: a generative model G that captures the data distribution, and a discriminative model D that estimates the probability that a sample came from the training data rather than G.
+                        </p>
+<div class="mt-4 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 dark:border-slate-800 pt-4">
+<div class="flex items-center gap-6 text-slate-500 text-xs">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">calendar_today</span>
+<span>Jun 10, 2014</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">chat_bubble_outline</span>
+<span>89 comments</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">format_quote</span>
+<span>65k citations</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+<button class="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-all shadow-sm shadow-primary/20">
+                                    Read Paper
+                                </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Paper Card 3 -->
+<div class="group flex flex-col md:flex-row gap-6 p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm hover:shadow-md hover:border-primary/30 transition-all">
+<div class="w-full md:w-48 h-32 md:h-full bg-slate-100 dark:bg-slate-800 rounded-lg flex-shrink-0 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/10 to-primary/5"></div>
+<div class="absolute inset-0 flex items-center justify-center opacity-20 group-hover:opacity-40 transition-opacity">
+<span class="material-symbols-outlined text-6xl">language</span>
+</div>
+<div class="absolute top-2 right-2">
+<span class="px-2 py-1 text-[10px] font-bold uppercase tracking-wider bg-white/90 dark:bg-slate-900/90 rounded text-primary">PDF</span>
+</div>
+</div>
+<div class="flex flex-col flex-1 gap-2">
+<div class="flex flex-wrap gap-2 mb-1">
+<span class="px-2 py-0.5 rounded bg-primary/10 text-primary text-xs font-semibold">LLMs</span>
+<span class="px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-500 text-xs font-semibold">Scaling Laws</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-slate-900 dark:text-white group-hover:text-primary transition-colors">Language Models are Few-Shot Learners</h3>
+<p class="text-sm font-medium text-slate-600 dark:text-slate-400">Tom B. Brown, Benjamin Mann, Nick Ryder, et al.</p>
+<p class="text-sm text-slate-500 dark:text-slate-400 line-clamp-2 leading-relaxed">
+                            Recent work has demonstrated substantial gains on many NLP tasks and benchmarks by pre-training on a large corpus of text followed by fine-tuning on a specific task. While typically task-agnostic in architecture, this method still requires task-specific fine-tuning datasets of thousands or tens of thousands of examples.
+                        </p>
+<div class="mt-4 flex flex-wrap items-center justify-between gap-4 border-t border-slate-100 dark:border-slate-800 pt-4">
+<div class="flex items-center gap-6 text-slate-500 text-xs">
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">calendar_today</span>
+<span>May 28, 2020</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">chat_bubble_outline</span>
+<span>215 comments</span>
+</div>
+<div class="flex items-center gap-1.5">
+<span class="material-symbols-outlined text-base">format_quote</span>
+<span>24k citations</span>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<button class="p-2 text-slate-400 hover:text-red-500 transition-colors">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+<button class="bg-primary hover:bg-primary/90 text-white px-4 py-2 rounded-lg text-sm font-semibold transition-all shadow-sm shadow-primary/20">
+                                    Read Paper
+                                </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-12 flex items-center justify-center gap-2">
+<button class="flex items-center justify-center h-10 w-10 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="h-10 w-10 rounded-lg bg-primary text-white font-bold text-sm">1</button>
+<button class="h-10 w-10 rounded-lg border border-transparent text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 font-medium text-sm transition-colors">2</button>
+<button class="h-10 w-10 rounded-lg border border-transparent text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 font-medium text-sm transition-colors">3</button>
+<span class="text-slate-400 px-2">...</span>
+<button class="h-10 w-10 rounded-lg border border-transparent text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 font-medium text-sm transition-colors">12</button>
+<button class="flex items-center justify-center h-10 w-10 rounded-lg border border-slate-200 dark:border-slate-800 text-slate-600 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</div>
+</main>
+<!-- Bottom Navigation Mobile -->
+<nav class="sticky bottom-0 md:hidden bg-white dark:bg-background-dark border-t border-slate-200 dark:border-slate-800 px-4 pb-4 pt-2 flex items-center justify-around z-50">
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined">library_books</span>
+<span class="text-[10px] font-bold">Library</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">explore</span>
+<span class="text-[10px] font-medium">Explore</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">bookmark</span>
+<span class="text-[10px] font-medium">Saved</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-500" href="#">
+<span class="material-symbols-outlined">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</nav>
+<footer class="hidden md:block py-8 border-t border-slate-200 dark:border-slate-800 mt-12">
+<div class="max-w-7xl mx-auto px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-slate-500 text-sm">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">menu_book</span>
+<span class="font-bold text-slate-900 dark:text-white">ScholarHub</span>
+<span>© 2024. All rights reserved.</span>
+</div>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="hover:text-primary transition-colors" href="#">Terms of Service</a>
+<a class="hover:text-primary transition-colors" href="#">API Documentation</a>
+</div>
+</div>
+</footer>
+</div>
+</body></html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Upload Research Paper</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1162d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+<div class="flex-1 flex flex-col items-center py-8 px-4 sm:px-6 lg:px-8">
+<div class="w-full max-w-2xl bg-white dark:bg-slate-900 rounded-xl shadow-sm border border-slate-200 dark:border-slate-800 overflow-hidden">
+<div class="flex items-center p-6 border-b border-slate-100 dark:border-slate-800">
+<div class="p-2 rounded-lg bg-primary/10 text-primary mr-4">
+<span class="material-symbols-outlined">arrow_back</span>
+</div>
+<div>
+<h1 class="text-xl font-bold tracking-tight">Upload Research Paper</h1>
+<p class="text-sm text-slate-500 dark:text-slate-400">Admin &amp; Faculty Dashboard</p>
+</div>
+</div>
+<form class="p-6 space-y-6">
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300">Manuscript File</label>
+<div class="relative group border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-xl p-8 flex flex-col items-center justify-center hover:border-primary transition-colors cursor-pointer bg-slate-50 dark:bg-slate-800/50">
+<div class="size-14 rounded-full bg-primary/10 flex items-center justify-center mb-4 text-primary">
+<span class="material-symbols-outlined !text-3xl">cloud_upload</span>
+</div>
+<div class="text-center">
+<p class="text-base font-medium">Click to upload or drag and drop</p>
+<p class="text-xs text-slate-500 mt-1">PDF, DOCX up to 25MB</p>
+</div>
+<input class="absolute inset-0 opacity-0 cursor-pointer" type="file"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300">Paper Title</label>
+<input class="w-full h-12 px-4 rounded-lg border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all placeholder:text-slate-400" placeholder="e.g. Neural Networks in Quantum Computing" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300">Abstract</label>
+<textarea class="w-full min-h-[160px] p-4 rounded-lg border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-900 dark:text-slate-100 focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all placeholder:text-slate-400 resize-none" placeholder="Provide a brief summary of the research methodology and key findings..."></textarea>
+</div>
+<div class="space-y-2">
+<label class="block text-sm font-semibold text-slate-700 dark:text-slate-300">Classification Tags</label>
+<div class="flex flex-wrap gap-2 p-3 min-h-[48px] rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+<div class="inline-flex items-center gap-1 px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full">
+                            Machine Learning
+                            <span class="material-symbols-outlined !text-sm cursor-pointer">close</span>
+</div>
+<div class="inline-flex items-center gap-1 px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full">
+                            Physics
+                            <span class="material-symbols-outlined !text-sm cursor-pointer">close</span>
+</div>
+<div class="inline-flex items-center gap-1 px-3 py-1 bg-primary/10 text-primary text-xs font-semibold rounded-full">
+                            Data Science
+                            <span class="material-symbols-outlined !text-sm cursor-pointer">close</span>
+</div>
+<input class="flex-1 bg-transparent border-none focus:ring-0 text-sm p-0 min-w-[120px]" placeholder="Add a tag..." type="text"/>
+</div>
+</div>
+<div class="pt-4 flex flex-col sm:flex-row items-center gap-3">
+<button class="w-full sm:flex-1 h-12 bg-primary hover:bg-primary/90 text-white font-semibold rounded-lg shadow-sm transition-all flex items-center justify-center gap-2" type="submit">
+<span class="material-symbols-outlined">publish</span>
+                        Upload Paper
+                    </button>
+<button class="w-full sm:w-auto px-8 h-12 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 font-semibold rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-all" type="button">
+                        Save Draft
+                    </button>
+</div>
+</form>
+<div class="px-6 py-4 bg-slate-50 dark:bg-slate-800/30 border-t border-slate-100 dark:border-slate-800 flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-slate-500">
+<span class="material-symbols-outlined !text-sm">info</span>
+                    Your submission will be reviewed by the board
+                </div>
+<div class="flex items-center gap-4">
+<span class="block size-2 rounded-full bg-green-500"></span>
+<span class="text-xs font-medium text-slate-500">System Ready</span>
+</div>
+</div>
+</div>
+<div class="mt-8 text-center text-slate-500 dark:text-slate-400 text-sm">
+<p>© 2024 University Research Repository • Faculty Portal</p>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>User Profile | Academic Hub</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1162d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<div class="max-w-2xl mx-auto bg-white dark:bg-slate-900 shadow-sm min-h-screen flex flex-col">
+<!-- Header -->
+<div class="flex items-center px-4 py-4 justify-between border-b border-slate-200 dark:border-slate-800">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800 p-2 rounded-full transition-colors">arrow_back</span>
+<h1 class="text-lg font-bold tracking-tight">Profile</h1>
+</div>
+<div class="flex items-center gap-2">
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+<!-- Profile Hero Section -->
+<div class="p-6 flex flex-col items-center border-b border-slate-100 dark:border-slate-800">
+<div class="relative group">
+<div class="size-32 rounded-full border-4 border-white dark:border-slate-800 shadow-md bg-cover bg-center" data-alt="Professional portrait of Dr. Aris Thorne in a neutral background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCaC9jr5ZTFM9uznfUR2QkD9MspEPvmKsHE126g2p0cQoAlGHzSC0p3p3sYSr7GLS0q0Nyiv6sZ2zgdW-9y1igCYEXA_4OssNPG65XlLFNORx3Dr7Ton-k4Zc9OGYv3_yKNl1CqgV15_3Ck8WJRjsIekew9CaCkvKC7BrTFXhFU-DIQaAp4IkG22RWx5jZQ3CFuKr-hE3jSph1E9a0c28rD9bbGgPTgmwUSU0QZh3PMEVAp3o2a9jN9q-Ek0WcbvWPCA5mfwGrS-nA')">
+</div>
+<div class="absolute bottom-1 right-1 bg-primary text-white size-8 rounded-full flex items-center justify-center border-2 border-white dark:border-slate-900">
+<span class="material-symbols-outlined text-sm">verified</span>
+</div>
+</div>
+<div class="mt-4 text-center">
+<h2 class="text-2xl font-bold text-slate-900 dark:text-slate-50">Dr. Aris Thorne</h2>
+<p class="text-primary font-medium text-sm mt-1 uppercase tracking-wider">Stanford University</p>
+<p class="mt-3 text-slate-600 dark:text-slate-400 text-sm max-w-md leading-relaxed">
+                    Professor of Quantum Computing. Focused on the intersection of neural networks, cryptographic protocols, and post-quantum security architectures.
+                </p>
+</div>
+<div class="flex gap-3 w-full max-w-sm mt-6">
+<button class="flex-1 bg-primary text-white font-semibold py-2 rounded-lg hover:bg-primary/90 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">person_add</span>
+                    Follow
+                </button>
+<button class="flex-1 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 font-semibold py-2 rounded-lg hover:bg-slate-200 dark:hover:bg-slate-700 transition-colors">
+                    Edit Profile
+                </button>
+</div>
+</div>
+<!-- Stats Grid -->
+<div class="flex divide-x divide-slate-100 dark:divide-slate-800 border-b border-slate-100 dark:border-slate-800">
+<div class="flex-1 py-4 flex flex-col items-center">
+<span class="text-xl font-bold text-slate-900 dark:text-slate-50">124</span>
+<span class="text-xs text-slate-500 uppercase tracking-tighter">Papers</span>
+</div>
+<div class="flex-1 py-4 flex flex-col items-center">
+<span class="text-xl font-bold text-slate-900 dark:text-slate-50">3.8k</span>
+<span class="text-xs text-slate-500 uppercase tracking-tighter">Citations</span>
+</div>
+<div class="flex-1 py-4 flex flex-col items-center">
+<span class="text-xl font-bold text-slate-900 dark:text-slate-50">42</span>
+<span class="text-xs text-slate-500 uppercase tracking-tighter">Comments</span>
+</div>
+</div>
+<!-- Tabs Navigation -->
+<div class="flex border-b border-slate-200 dark:border-slate-800 sticky top-0 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md z-10">
+<button class="flex-1 py-4 text-sm font-bold border-b-2 border-primary text-primary">
+                Papers Uploaded
+            </button>
+<button class="flex-1 py-4 text-sm font-medium text-slate-500 dark:text-slate-400 border-b-2 border-transparent hover:text-slate-700 dark:hover:text-slate-200">
+                Comments Posted
+            </button>
+</div>
+<!-- Content Area: List of Papers -->
+<div class="flex-1 p-4 space-y-4 bg-slate-50 dark:bg-slate-950">
+<!-- Paper Card 1 -->
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-primary/50 transition-colors">
+<div class="flex justify-between items-start gap-4">
+<div class="space-y-1">
+<span class="inline-block px-2 py-0.5 rounded bg-primary/10 text-primary text-[10px] font-bold uppercase">Journal Article</span>
+<h3 class="font-bold text-slate-900 dark:text-slate-50 leading-snug">Scalable Neural Architectures for Quantum Circuit Optimization</h3>
+<p class="text-xs text-slate-500 mt-1 italic">Published in Nature Communications • Jan 2024</p>
+</div>
+<button class="text-slate-400 hover:text-primary">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<div class="flex gap-4">
+<div class="flex items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined text-sm">visibility</span>
+<span class="text-xs">1.2k</span>
+</div>
+<div class="flex items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined text-sm">download</span>
+<span class="text-xs">450</span>
+</div>
+</div>
+<button class="text-primary text-xs font-bold flex items-center gap-1">
+                        View Paper <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Paper Card 2 -->
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-primary/50 transition-colors">
+<div class="flex justify-between items-start gap-4">
+<div class="space-y-1">
+<span class="inline-block px-2 py-0.5 rounded bg-emerald-100 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400 text-[10px] font-bold uppercase">Pre-print</span>
+<h3 class="font-bold text-slate-900 dark:text-slate-50 leading-snug">Lattice-based Cryptography in Distributed Ledger Systems</h3>
+<p class="text-xs text-slate-500 mt-1 italic">arXiv:2311.4502 • Nov 2023</p>
+</div>
+<button class="text-slate-400 hover:text-primary">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<div class="flex gap-4">
+<div class="flex items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined text-sm">visibility</span>
+<span class="text-xs">890</span>
+</div>
+<div class="flex items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined text-sm">download</span>
+<span class="text-xs">120</span>
+</div>
+</div>
+<button class="text-primary text-xs font-bold flex items-center gap-1">
+                        View Paper <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Paper Card 3 -->
+<div class="bg-white dark:bg-slate-900 p-4 rounded-xl border border-slate-200 dark:border-slate-800 shadow-sm hover:border-primary/50 transition-colors opacity-80">
+<div class="flex justify-between items-start gap-4">
+<div class="space-y-1">
+<span class="inline-block px-2 py-0.5 rounded bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400 text-[10px] font-bold uppercase">Conference Paper</span>
+<h3 class="font-bold text-slate-900 dark:text-slate-50 leading-snug">Fault-Tolerant Quantum Gates: A Machine Learning Perspective</h3>
+<p class="text-xs text-slate-500 mt-1 italic">ICML 2023 Proceedings • July 2023</p>
+</div>
+<button class="text-slate-400 hover:text-primary">
+<span class="material-symbols-outlined">more_vert</span>
+</button>
+</div>
+<div class="mt-4 flex items-center justify-between">
+<div class="flex gap-4">
+<div class="flex items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined text-sm">visibility</span>
+<span class="text-xs">3.4k</span>
+</div>
+<div class="flex items-center gap-1 text-slate-500">
+<span class="material-symbols-outlined text-sm">download</span>
+<span class="text-xs">2.1k</span>
+</div>
+</div>
+<button class="text-primary text-xs font-bold flex items-center gap-1">
+                        View Paper <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+</div>
+<!-- Load More -->
+<button class="w-full py-3 text-sm text-slate-500 dark:text-slate-400 font-medium hover:text-primary transition-colors">
+                View All 124 Papers
+            </button>
+</div>
+<!-- Bottom Navigation Bar -->
+<div class="sticky bottom-0 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800 flex justify-around items-center px-4 py-3">
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">home</span>
+<span class="text-[10px] font-medium">Home</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">book</span>
+<span class="text-[10px] font-medium">Library</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-slate-400" href="#">
+<span class="material-symbols-outlined">search</span>
+<span class="text-[10px] font-medium">Search</span>
+</a>
+<a class="flex flex-col items-center gap-1 text-primary" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">person</span>
+<span class="text-[10px] font-medium">Profile</span>
+</a>
+</div>
+</div>
+</body></html>

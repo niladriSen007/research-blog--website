@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ScholarHub - Academic Research Platform</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#1162d4",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101822",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-200 dark:border-slate-800 dark:bg-background-dark/80">
+<div class="max-w-7xl mx-auto px-4 h-16 flex items-center justify-between">
+<div class="flex items-center gap-4">
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<div class="flex items-center gap-2">
+<div class="bg-primary p-1.5 rounded-lg text-white">
+<span class="material-symbols-outlined text-xl">auto_stories</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight text-slate-900 dark:text-slate-100">ScholarHub</h1>
+</div>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Browse</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Journals</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Conferences</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">About</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-lg md:hidden">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="hidden md:flex items-center gap-2 px-4 py-2 bg-primary text-white rounded-lg font-medium text-sm hover:bg-primary/90 transition-colors">
+<span class="material-symbols-outlined text-sm">upload</span>
+                    Submit Paper
+                </button>
+<div class="w-8 h-8 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden border border-slate-300">
+<img alt="Profile" class="w-full h-full object-cover" data-alt="User profile avatar image" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyYO-tCEVyXfXmErgI87pBzvfUdPTqu5GINBsaEOOoM-LXk_blpg2_gA44rwazl3rMcz-YzY50yixFoJAAsdWs8KVzUEbWmXxBuJoVuKdcS95C9FemAJHK84awUJTac5t5DSwONfLC2lkoOYwEXml2HAzX9E62sTgrJALUlDs_46OuRGOdfRfe4rPTdb2OGtoDafWTIXuLjEso6UnmShCV2lAmR5m7sTvHgfGb2pVmAU3CiDmUIk1P0mGEdfbZYPpW80nqgKcrZAc"/>
+</div>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 py-8">
+<!-- Search Section -->
+<section class="max-w-3xl mx-auto mb-12 text-center">
+<h2 class="text-3xl font-extrabold mb-6 tracking-tight">The home of breakthrough research.</h2>
+<div class="relative group">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none text-slate-400">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="w-full pl-12 pr-4 py-4 rounded-xl border-slate-200 bg-white dark:bg-slate-900 dark:border-slate-800 focus:ring-2 focus:ring-primary focus:border-transparent shadow-sm transition-all" placeholder="Search 2,400,000+ research papers, authors, or topics..." type="text"/>
+</div>
+<!-- Tags Filter -->
+<div class="flex flex-wrap justify-center gap-2 mt-6">
+<button class="px-4 py-1.5 rounded-full bg-primary text-white text-sm font-medium">All Topics</button>
+<button class="px-4 py-1.5 rounded-full bg-white border border-slate-200 hover:border-primary hover:text-primary text-slate-600 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-400 text-sm font-medium transition-all">AI</button>
+<button class="px-4 py-1.5 rounded-full bg-white border border-slate-200 hover:border-primary hover:text-primary text-slate-600 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-400 text-sm font-medium transition-all">Machine Learning</button>
+<button class="px-4 py-1.5 rounded-full bg-white border border-slate-200 hover:border-primary hover:text-primary text-slate-600 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-400 text-sm font-medium transition-all">NLP</button>
+<button class="px-4 py-1.5 rounded-full bg-white border border-slate-200 hover:border-primary hover:text-primary text-slate-600 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-400 text-sm font-medium transition-all">Computer Vision</button>
+<button class="px-4 py-1.5 rounded-full bg-white border border-slate-200 hover:border-primary hover:text-primary text-slate-600 dark:bg-slate-900 dark:border-slate-800 dark:text-slate-400 text-sm font-medium transition-all">Biotech</button>
+</div>
+</section>
+<!-- Featured Research -->
+<section class="mb-16">
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold border-l-4 border-primary pl-4">Featured Research</h3>
+<a class="text-sm font-semibold text-primary flex items-center gap-1 hover:underline" href="#">
+                    View Trending
+                    <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Featured Card 1 -->
+<article class="group cursor-pointer">
+<div class="aspect-[16/9] overflow-hidden rounded-xl mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Neural network visualization with bright blue sparks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjJb6-plBEvCiJzS_M0uDLP1SEJmkWO1j5gY8E5FmJKQAQQTN6zXOY7ym7xqxgajRDVM-aoMSiJR30PRl66Xjf558sIwPoo5Ia6Lavd7sfgAcWvmpFu7PinT3lM-3gowuZAqvKfuEys_A2QgoD-7yqwgS1JjxXg9kJdwa53JohTaybKB60ieHqlzzHl1_nyF-pfvzUQcuJRByA708Mdfi-HoVo1HueLJwgezzZPd_tx6Q0qWR1lkpHN2-ERMAfojijHtwtGeIxzRs"/>
+<div class="absolute top-3 left-3 px-2 py-1 bg-white/90 backdrop-blur rounded text-[10px] font-bold uppercase tracking-wider text-primary shadow-sm">Hot</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex gap-2 text-[11px] font-bold text-slate-500 uppercase tracking-widest">
+<span>Artificial Intelligence</span>
+<span>•</span>
+<span>12 Min Read</span>
+</div>
+<h4 class="text-xl font-bold leading-tight group-hover:text-primary transition-colors">Attention is All You Need: Scaling Transformer Architectures</h4>
+<p class="text-slate-600 dark:text-slate-400 line-clamp-2 text-sm">Vaswani et al. explores the paradigm shift in natural language processing through the introduction of self-attention mechanisms.</p>
+<div class="flex items-center gap-3 mt-2">
+<div class="w-6 h-6 rounded-full bg-slate-200">
+<img class="rounded-full w-full h-full object-cover" data-alt="Author portrait of a male researcher" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQV7M5mUY7z2i6rQ3MUIkJw8-f5Db0lXkik1aCjzPorKH8q4ScPUprBkfR011oNKh6pKW9E-s9K9jPbu2Q4eF7NbCC27iDvgyi3vN1YUKRUD1HedTkjoFSb2TI48pTr-0u8qktjf8TGvcOnVkseTdCELR9I3z8cTEhu3oKG_im_TCUjikppuHPhVmh0sUZVAOqUk5j0Q6fDVjTrrybguVN-a9bBZjugUmP9nBakKhK59r3kAunWFs7NCM-xdkvmYRjg9HHtzGC9Q8"/>
+</div>
+<span class="text-xs font-medium text-slate-700 dark:text-slate-300 italic">Ashish Vaswani, et al.</span>
+</div>
+</div>
+</article>
+<!-- Featured Card 2 -->
+<article class="group cursor-pointer">
+<div class="aspect-[16/9] overflow-hidden rounded-xl mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Server rack blue lights in data center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBJyZwl_iqumtLcm4XvMFdF0Dn14Dn8pDelFBwovm2YGypnEh74fugzrdl0Iey1ADlcC7Ia5lmcCMforBb0IwuwZiV6Tn3nHq2PaM_3Y_BZoViEy-CBifh276k8bSMidmu2lATVEID2f2XXoLfhy_hjRAoIwvhmP6ds1Wl7i5gOJLIf_8PwKHgo0awKj8bbPCPmiEODC-hwz5BGRUSbylnQac4Vj7bJc-6mnaJxSIQ5qkm8XsuIdn6I858A0_R7TbBi3i5W1BCP9xg"/>
+<div class="absolute top-3 left-3 px-2 py-1 bg-white/90 backdrop-blur rounded text-[10px] font-bold uppercase tracking-wider text-primary shadow-sm">Recent</div>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex gap-2 text-[11px] font-bold text-slate-500 uppercase tracking-widest">
+<span>Deep Learning</span>
+<span>•</span>
+<span>18 Min Read</span>
+</div>
+<h4 class="text-xl font-bold leading-tight group-hover:text-primary transition-colors">GPT-4 Technical Report: Capabilities and Safety Measures</h4>
+<p class="text-slate-600 dark:text-slate-400 line-clamp-2 text-sm">A comprehensive look into the development, safety alignment, and performance benchmarks of OpenAI's latest model.</p>
+<div class="flex items-center gap-3 mt-2">
+<div class="w-6 h-6 rounded-full bg-slate-200">
+<img class="rounded-full w-full h-full object-cover" data-alt="Robot head silhouette on blue background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCoKNWHwx9AVUa8FUdhISL_AwIT_V0mXIAza3qquc8CWnWHg6KtujeUsC0reyZtb3Y-7gmsFmMlCbXIlFdOPAaH5N7yceIHIwLk_XMYxkveXS8ONAOydnw_UeCVW02tZ56mhTaLu9wr0nW1ORE0L_bgYKk456lq2MSBWrCZN62mED_YkeL9bmGo0l_SCQvnbiTidMC2AahWbMtLNwxbVZBZM_1UQ-Xzl_oWMoVsY3xfXxxew77Cbtfpod06_XQgPbQ0lML80mBjmZg"/>
+</div>
+<span class="text-xs font-medium text-slate-700 dark:text-slate-300 italic">OpenAI Research Team</span>
+</div>
+</div>
+</article>
+<!-- Featured Card 3 -->
+<article class="group cursor-pointer">
+<div class="aspect-[16/9] overflow-hidden rounded-xl mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="Microscope lens and laboratory research equipment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEHLcP9n0T4brNgUjDVKbJnETZkAh8k0Bp3ofCAumZV0lMMlIDwzzDglVAI5yb9nZbCu1pKUUe_CBsQf6o_7Lw3QNJdsiP15blzkXXy7I5gm-wm2HOmuhFT4iJjsJYmmO0OefDIpZGxHUddTquOOwEDqQ5aWVaeHa9ahTUj8mMNF0Q6YUsZkuE39WpijOhQnletIhdBgfnyACUOpAg6XDpDbfUqKx9JcwsT2H3ehHDaT2S_5q8DNvTTY2v77hl-d24nEYrYeNqWgw"/>
+</div>
+<div class="flex flex-col gap-2">
+<div class="flex gap-2 text-[11px] font-bold text-slate-500 uppercase tracking-widest">
+<span>Computer Vision</span>
+<span>•</span>
+<span>15 Min Read</span>
+</div>
+<h4 class="text-xl font-bold leading-tight group-hover:text-primary transition-colors">ResNet: Deep Residual Learning for Image Recognition</h4>
+<p class="text-slate-600 dark:text-slate-400 line-clamp-2 text-sm">Redefining deep neural networks using residual mapping to enable training of significantly deeper architectures.</p>
+<div class="flex items-center gap-3 mt-2">
+<div class="w-6 h-6 rounded-full bg-slate-200">
+<img class="rounded-full w-full h-full object-cover" data-alt="Author portrait of a professional academic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAzggN_AF6__Z6Z1nfr14GkakOTT7qREdWRi4DH3W8zlcibcl5Phi-k9yQqCBaE555fBLtgpnYE5LUdIVlNzIl3nEbAbej3DJoXTqBz7nxzVsyU0Rq0jPNlwZOyZSEgQkKaf_fBTQuSQPzn4Ats1A8N3MWH7L2gM3FmPqbDjakKUTR18JxmWs59UG5zqfpouDFDgw-Cm4eEGu69G2uoJLPAi-KMVNEfSTKmsHrVt78FrAqTMjbHshDHvaI9B8H7pdZcRA6BWsYCYpc"/>
+</div>
+<span class="text-xs font-medium text-slate-700 dark:text-slate-300 italic">Kaiming He, et al.</span>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Recent Uploads List -->
+<section>
+<div class="flex items-center justify-between mb-8">
+<h3 class="text-xl font-bold border-l-4 border-slate-300 pl-4">Recent Uploads</h3>
+<div class="flex items-center gap-4 text-sm font-medium">
+<button class="text-primary border-b-2 border-primary pb-1">Latest</button>
+<button class="text-slate-400 hover:text-slate-600 pb-1">Most Cited</button>
+</div>
+</div>
+<div class="space-y-8 max-w-4xl">
+<!-- Recent Item 1 -->
+<div class="flex flex-col sm:flex-row gap-6 items-start">
+<div class="flex-1 order-2 sm:order-1">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-xs font-bold text-primary px-2 py-0.5 bg-primary/10 rounded">NLP</span>
+<span class="text-xs text-slate-400">Dec 12, 2023</span>
+</div>
+<h5 class="text-lg font-bold mb-1 hover:text-primary cursor-pointer transition-colors">Efficient Fine-Tuning of Large Language Models with LoRA</h5>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-3">Exploring low-rank adaptation to reduce the number of trainable parameters for task-specific fine-tuning.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-slate-500">
+<span class="material-symbols-outlined text-sm">visibility</span> 4.2k views
+                                <span class="material-symbols-outlined text-sm">download</span> 892 downloads
+                            </div>
+<button class="text-primary hover:bg-primary/10 p-1.5 rounded-full transition-colors">
+<span class="material-symbols-outlined">bookmark_add</span>
+</button>
+</div>
+</div>
+<div class="w-full sm:w-32 h-32 shrink-0 bg-slate-100 dark:bg-slate-800 rounded-lg overflow-hidden order-1 sm:order-2">
+<img class="w-full h-full object-cover" data-alt="Abstract colorful light streaks on dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuARy1XA31exxHfhrgQtBC2CQTBbQLJN9wlRJ4fk8vaveNXhXNDKJG9ewitMPUkGkbzovFJs--PI5lZCEGHPSDN7DX2IiViyZp8YB7SLBBEpFoOKV3wVCBhzuj5CwAIUOZmLMNjsEQKp99jhwVkxsBubWiVvBygMMhwbUVTRgpP1jicudmmkBvzVdKfCHR0EXCDKLrz4jpdusIrDAcfxD4JPAda_CS4e74K9BoXdE0iyGprhTY5H6PU4Xj4lHcd4IxaY-4bH9klqxUc"/>
+</div>
+</div>
+<hr class="border-slate-100 dark:border-slate-800"/>
+<!-- Recent Item 2 -->
+<div class="flex flex-col sm:flex-row gap-6 items-start">
+<div class="flex-1 order-2 sm:order-1">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-xs font-bold text-primary px-2 py-0.5 bg-primary/10 rounded">Medicine</span>
+<span class="text-xs text-slate-400">Dec 10, 2023</span>
+</div>
+<h5 class="text-lg font-bold mb-1 hover:text-primary cursor-pointer transition-colors">Genomic sequencing in early diagnosis of rare pediatric disorders</h5>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-3">A study on the efficacy of rapid whole-genome sequencing for infants in intensive care units.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-slate-500">
+<span class="material-symbols-outlined text-sm">visibility</span> 2.1k views
+                                <span class="material-symbols-outlined text-sm">download</span> 540 downloads
+                            </div>
+<button class="text-primary hover:bg-primary/10 p-1.5 rounded-full transition-colors">
+<span class="material-symbols-outlined text-sm">bookmark_add</span>
+</button>
+</div>
+</div>
+<div class="w-full sm:w-32 h-32 shrink-0 bg-slate-100 dark:bg-slate-800 rounded-lg overflow-hidden order-1 sm:order-2">
+<img class="w-full h-full object-cover" data-alt="Lab technician working with test tubes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx70qGugewC4CzT6mu-xAw8ITndBZTJJQFZ1cvvG5fnx7YMBfTYZ5xmkNMyp5Z4cniXqMcbOXtX1E7_cgCNpvJXrRfTmc5MNww2xvigaiIToUoyMRRi-fa3PB2uJK9AfDM9IYiDUmK_H3nmh_ob4M5SNoosC-rQ7ky7TqvthdyChN76Mt_wM0qLYK2H2svzBT59BhLw2p_xAnjrAS5aKB05ysivXmb6WOUvy2JYh5RpXeHa206YB3bnWG998IgYY4c9FNU5bGu3SY"/>
+</div>
+</div>
+<hr class="border-slate-100 dark:border-slate-800"/>
+<!-- Recent Item 3 -->
+<div class="flex flex-col sm:flex-row gap-6 items-start">
+<div class="flex-1 order-2 sm:order-1">
+<div class="flex items-center gap-2 mb-2">
+<span class="text-xs font-bold text-primary px-2 py-0.5 bg-primary/10 rounded">Climate</span>
+<span class="text-xs text-slate-400">Dec 08, 2023</span>
+</div>
+<h5 class="text-lg font-bold mb-1 hover:text-primary cursor-pointer transition-colors">Oceanic thermal shifts and their impact on global coral ecosystems</h5>
+<p class="text-slate-600 dark:text-slate-400 text-sm mb-3">Predicting bleaching events using high-resolution satellite temperature data and machine learning.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-2 text-xs text-slate-500">
+<span class="material-symbols-outlined text-sm">visibility</span> 1.8k views
+                                <span class="material-symbols-outlined text-sm">download</span> 210 downloads
+                            </div>
+<button class="text-primary hover:bg-primary/10 p-1.5 rounded-full transition-colors">
+<span class="material-symbols-outlined text-sm">bookmark_add</span>
+</button>
+</div>
+</div>
+<div class="w-full sm:w-32 h-32 shrink-0 bg-slate-100 dark:bg-slate-800 rounded-lg overflow-hidden order-1 sm:order-2">
+<img class="w-full h-full object-cover" data-alt="Satellite view of earth glowing blue" src="https://lh3.googleusercontent.com/aida-public/AB6AXuABY8OSTXwcNxHxkb-q90Ze_q8JtB8lAZ4m1SitBVJ34jlnCP_RLjD6pzCRvNDQnSx63mu4ZpiYR2_AZeSjkU5JOUvPiBqUnl4h4UXOTVRsaxytv77jCz9rz6uH4iluoGX4TVCGiUtL7EZSpM1wmhl4pQWOCeb8wK09Bx2NXlsikI9FePQ5_b1V22tTaZDYLRvX6V-4MGIySJbIcGzkSV-iPIclRfkmHdnQxEfH1IoJM6uJmblLdWs5NY8TPAR60wpVEM4roF-TGKo"/>
+</div>
+</div>
+</div>
+<button class="mt-12 w-full py-4 border border-slate-200 dark:border-slate-800 rounded-xl text-sm font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 transition-colors">
+                Load More Research
+            </button>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-white border-t border-slate-200 dark:bg-background-dark dark:border-slate-800 mt-20 pt-12 pb-8">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8 mb-12">
+<div class="col-span-2">
+<div class="flex items-center gap-2 mb-4">
+<div class="bg-primary p-1.5 rounded-lg text-white">
+<span class="material-symbols-outlined text-xl">auto_stories</span>
+</div>
+<h1 class="text-xl font-bold tracking-tight">ScholarHub</h1>
+</div>
+<p class="text-slate-500 dark:text-slate-400 max-w-xs text-sm">
+                        Advancing human knowledge through open and accessible academic research sharing. Join thousands of scholars today.
+                    </p>
+</div>
+<div>
+<h6 class="font-bold text-sm mb-4">Company</h6>
+<ul class="space-y-2 text-sm text-slate-500 dark:text-slate-400">
+<li><a class="hover:text-primary" href="#">About Us</a></li>
+<li><a class="hover:text-primary" href="#">Careers</a></li>
+<li><a class="hover:text-primary" href="#">Press</a></li>
+<li><a class="hover:text-primary" href="#">Contact</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-bold text-sm mb-4">Resources</h6>
+<ul class="space-y-2 text-sm text-slate-500 dark:text-slate-400">
+<li><a class="hover:text-primary" href="#">API Docs</a></li>
+<li><a class="hover:text-primary" href="#">Help Center</a></li>
+<li><a class="hover:text-primary" href="#">Guidelines</a></li>
+<li><a class="hover:text-primary" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-100 dark:border-slate-800 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-slate-400">© 2023 ScholarHub Inc. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined text-xl">language</span></a>
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined text-xl">share</span></a>
+<a class="text-slate-400 hover:text-primary" href="#"><span class="material-symbols-outlined text-xl">mail</span></a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
